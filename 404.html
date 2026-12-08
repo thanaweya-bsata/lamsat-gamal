@@ -26,6 +26,7 @@
       <a href="exercise.html">الرياضة</a>
       <a href="makeup.html">الميكب</a>
       <a href="care.html">العناية</a>
+      <a href="videos.html">الفيديوهات</a>
     </nav>
     <a class="btn" href="https://www.youtube.com/@AhlaNoskha?sub_confirmation=1" rel="noopener" target="_blank">اشتركي في القناة</a>
   </div>
@@ -45,6 +46,9 @@
         <p><a href="exercise.html">الرياضة</a></p>
         <p><a href="makeup.html">الميكب</a></p>
         <p><a href="care.html">العناية</a></p>
+        <p><a href="videos.html">كل الفيديوهات</a></p>
+        <p><a href="about.html">عن الموقع</a></p>
+        <p><a href="privacy.html">سياسة الخصوصية</a></p>
       </div>
       <div>
         <h3>القناة</h3>
@@ -54,5 +58,21 @@
     <p class="small" style="color:#c9aab8;margin-top:22px">المحتوى تعليمي عام وليس بديلًا عن استشارة الطبيب أو أخصائي التغذية. بعض روابط المنتجات روابط أفلييت، وقد نحصل على عمولة صغيرة من غير أن يتغير سعرك. © 2026 لمسة جمال</p>
   </div>
 </footer>
+
+<script>
+document.addEventListener('click',function(e){
+  var t=e.target, b=(t&&t.closest)?t.closest('.facade'):null;
+  if(!b) return;
+  var id=b.getAttribute('data-id'), label=b.getAttribute('aria-label')||'فيديو';
+  var f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+  f.title=label;
+  f.setAttribute('allow','accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+  f.setAttribute('allowfullscreen','');
+  f.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
+  var w=document.createElement('div'); w.className='video'; w.appendChild(f);
+  b.replaceWith(w);
+});
+</script>
 </body>
 </html>

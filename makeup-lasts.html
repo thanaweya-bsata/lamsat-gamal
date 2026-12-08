@@ -26,6 +26,7 @@
       <a href="exercise.html">الرياضة</a>
       <a href="makeup.html">الميكب</a>
       <a href="care.html">العناية</a>
+      <a href="videos.html">الفيديوهات</a>
     </nav>
     <a class="btn" href="https://www.youtube.com/@AhlaNoskha?sub_confirmation=1" rel="noopener" target="_blank">اشتركي في القناة</a>
   </div>
@@ -38,9 +39,10 @@
 <h1>إزاي تثبتي المكياج طول اليوم من غير طبقات تقيلة</h1>
 <p class="meta">الميكب · نُشر في ٨ ديسمبر ٢٠٢٦ · وقت القراية حوالي 4 دقايق</p>
 <div class="video">
-  <iframe src="https://www.youtube-nocookie.com/embed/J-nMb1_-kqg" title="إزاي تثبتي المكياج طول اليوم" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+  <iframe src="https://www.youtube-nocookie.com/embed/J-nMb1_-kqg" title="إزاي تثبتي المكياج طول اليوم" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
 <p class="small">الفيديو من قناة «أحلى نسخة منك» على يوتيوب: <a href="https://www.youtube.com/watch?v=J-nMb1_-kqg" rel="noopener" target="_blank">إزاي تثبتي المكياج طول اليوم</a></p>
+<p class="small">فيه فيديوهات أكتر في <a href="videos.html">صفحة كل الفيديوهات</a>، وكل مقالات <a href="makeup.html">قسم الميكب</a>.</p>
 
 <p>المكياج اللي بيسيح بعد ساعتين مش دايمًا مشكلة ماركة، غالبًا مشكلة ترتيب وكميات. لما البشرة تكون مرطبة كفاية والطبقات خفيفة، المكياج بيثبت أكتر، ولما البشرة تكون ناشفة أو مليانة طبقات، بيسيح ويتشقق.</p>
 <p>الأكاديمية الأمريكية للأمراض الجلدية بتأكد إن الأساس هو البساطة: تنظيف لطيف، مرطب، وواقي شمس، مع إدخال أي منتج جديد بالتدريج. ده مش كلام عن المكياج بس، هو الأساس اللي المكياج بيقف عليه.</p>
@@ -152,6 +154,7 @@
         <p><a href="exercise.html">الرياضة</a></p>
         <p><a href="makeup.html">الميكب</a></p>
         <p><a href="care.html">العناية</a></p>
+        <p><a href="videos.html">كل الفيديوهات</a></p>
       </div>
       <div>
         <h3>القناة</h3>
@@ -161,5 +164,21 @@
     <p class="small" style="color:#c9aab8;margin-top:22px">المحتوى تعليمي عام وليس بديلًا عن استشارة الطبيب أو أخصائي التغذية. بعض روابط المنتجات روابط أفلييت، وقد نحصل على عمولة صغيرة من غير أن يتغير سعرك. © 2026 لمسة جمال</p>
   </div>
 </footer>
+
+<script>
+document.addEventListener('click',function(e){
+  var t=e.target, b=(t&&t.closest)?t.closest('.facade'):null;
+  if(!b) return;
+  var id=b.getAttribute('data-id'), label=b.getAttribute('aria-label')||'فيديو';
+  var f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+  f.title=label;
+  f.setAttribute('allow','accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+  f.setAttribute('allowfullscreen','');
+  f.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
+  var w=document.createElement('div'); w.className='video'; w.appendChild(f);
+  b.replaceWith(w);
+});
+</script>
 </body>
 </html>

@@ -26,6 +26,7 @@
       <a href="exercise.html">الرياضة</a>
       <a href="makeup.html">الميكب</a>
       <a href="care.html">العناية</a>
+      <a href="videos.html">الفيديوهات</a>
     </nav>
     <a class="btn" href="https://www.youtube.com/@AhlaNoskha?sub_confirmation=1" rel="noopener" target="_blank">اشتركي في القناة</a>
   </div>
@@ -38,9 +39,10 @@
 <h1>٣ أخطاء في الفطار بتخليكي تجوعي طول اليوم</h1>
 <p class="meta">التخسيس · نُشر في ٨ ديسمبر ٢٠٢٦ · وقت القراية حوالي 5 دقايق</p>
 <div class="video">
-  <iframe src="https://www.youtube-nocookie.com/embed/g91SNSo82xc" title="٣ أخطاء في الفطار بتخليكي تجوعي طول اليوم" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+  <iframe src="https://www.youtube-nocookie.com/embed/g91SNSo82xc" title="٣ أخطاء في الفطار بتخليكي تجوعي طول اليوم" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
 <p class="small">الفيديو من قناة «أحلى نسخة منك» على يوتيوب: <a href="https://www.youtube.com/watch?v=g91SNSo82xc" rel="noopener" target="_blank">٣ أخطاء في الفطار بتخليكي تجوعي طول اليوم</a></p>
+<p class="small">فيه فيديوهات أكتر في <a href="videos.html">صفحة كل الفيديوهات</a>، وكل مقالات <a href="diet.html">قسم التخسيس</a>.</p>
 
 <p>لو حسّيتي إنك جعانة طول اليوم ومش عارفة السبب، ممكن يكون السبب أول ساعة في يومك. الفطار مش «وجبة زيادة» تتشاليها عشان توفري سعرات، هو اللي بيحدد إحساسك بالجوع لحد الغدا، ولو كان فطار سكري أو مفيهوش بروتين، هتلاقي نفسك بتدوري على سناكس كل ساعتين.</p>
 <p>هيئة الصحة البريطانية بتنصح بشكل واضح إنك متسيبيش الوجبات، لأن سيبان الوجبة بيخليكي تجوعي أكتر وبعدين تاكلي أكتر. والخطأ مش في إنك تفطري، الخطأ في إيه اللي بتفطري بيه.</p>
@@ -143,6 +145,7 @@
         <p><a href="exercise.html">الرياضة</a></p>
         <p><a href="makeup.html">الميكب</a></p>
         <p><a href="care.html">العناية</a></p>
+        <p><a href="videos.html">كل الفيديوهات</a></p>
       </div>
       <div>
         <h3>القناة</h3>
@@ -152,5 +155,21 @@
     <p class="small" style="color:#c9aab8;margin-top:22px">المحتوى تعليمي عام وليس بديلًا عن استشارة الطبيب أو أخصائي التغذية. بعض روابط المنتجات روابط أفلييت، وقد نحصل على عمولة صغيرة من غير أن يتغير سعرك. © 2026 لمسة جمال</p>
   </div>
 </footer>
+
+<script>
+document.addEventListener('click',function(e){
+  var t=e.target, b=(t&&t.closest)?t.closest('.facade'):null;
+  if(!b) return;
+  var id=b.getAttribute('data-id'), label=b.getAttribute('aria-label')||'فيديو';
+  var f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+  f.title=label;
+  f.setAttribute('allow','accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+  f.setAttribute('allowfullscreen','');
+  f.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
+  var w=document.createElement('div'); w.className='video'; w.appendChild(f);
+  b.replaceWith(w);
+});
+</script>
 </body>
 </html>

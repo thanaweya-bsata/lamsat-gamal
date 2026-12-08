@@ -26,6 +26,7 @@
       <a href="exercise.html">الرياضة</a>
       <a href="makeup.html">الميكب</a>
       <a href="care.html">العناية</a>
+      <a href="videos.html">الفيديوهات</a>
     </nav>
     <a class="btn" href="https://www.youtube.com/@AhlaNoskha?sub_confirmation=1" rel="noopener" target="_blank">اشتركي في القناة</a>
   </div>
@@ -38,9 +39,10 @@
 <h1>سيروم الجليكوليك: طريقة الاستخدام الصح للمبتدئات</h1>
 <p class="meta">العناية · نُشر في ٨ ديسمبر ٢٠٢٦ · وقت القراية حوالي 4 دقايق</p>
 <div class="video">
-  <iframe src="https://www.youtube-nocookie.com/embed/5sHwp_yMYP4" title="سيروم جليكوليك: طريقة الاستخدام الصح للمبتدئات" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+  <iframe src="https://www.youtube-nocookie.com/embed/5sHwp_yMYP4" title="سيروم جليكوليك: طريقة الاستخدام الصح للمبتدئات" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
 <p class="small">الفيديو من قناة «أحلى نسخة منك» على يوتيوب: <a href="https://www.youtube.com/watch?v=5sHwp_yMYP4" rel="noopener" target="_blank">سيروم جليكوليك: طريقة الاستخدام الصح للمبتدئات</a></p>
+<p class="small">فيه فيديوهات أكتر في <a href="videos.html">صفحة كل الفيديوهات</a>، وكل مقالات <a href="care.html">قسم العناية</a>.</p>
 
 <p>سيروم الجليكوليك من أشهر منتجات العناية بالبشرة، ومن أكترها اللي بيستخدم غلط. الجليكوليك حمض من عيلة الأحماض الألفا هيدروكسي، وبيشتغل على سطح البشرة عن طريق إنه بيساعد على تقشير الخلايا الميتة، وده اللي بيدي إحساس بالنعومة والإشراق مع الوقت.</p>
 <p>المشكلة إن ناس كتير بتبدأ بيه كل يوم، وبعد أسبوع بتحس بحرقان واحمرار وتقشر، وبعدها بتقول «المنتج مش مناسب». الحقيقة إن طريقة الاستخدام هي اللي غلط، مش المنتج بالضرورة.</p>
@@ -153,6 +155,7 @@
         <p><a href="exercise.html">الرياضة</a></p>
         <p><a href="makeup.html">الميكب</a></p>
         <p><a href="care.html">العناية</a></p>
+        <p><a href="videos.html">كل الفيديوهات</a></p>
       </div>
       <div>
         <h3>القناة</h3>
@@ -162,5 +165,21 @@
     <p class="small" style="color:#c9aab8;margin-top:22px">المحتوى تعليمي عام وليس بديلًا عن استشارة الطبيب أو أخصائي التغذية. بعض روابط المنتجات روابط أفلييت، وقد نحصل على عمولة صغيرة من غير أن يتغير سعرك. © 2026 لمسة جمال</p>
   </div>
 </footer>
+
+<script>
+document.addEventListener('click',function(e){
+  var t=e.target, b=(t&&t.closest)?t.closest('.facade'):null;
+  if(!b) return;
+  var id=b.getAttribute('data-id'), label=b.getAttribute('aria-label')||'فيديو';
+  var f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+  f.title=label;
+  f.setAttribute('allow','accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+  f.setAttribute('allowfullscreen','');
+  f.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
+  var w=document.createElement('div'); w.className='video'; w.appendChild(f);
+  b.replaceWith(w);
+});
+</script>
 </body>
 </html>
